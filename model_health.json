@@ -1,87 +1,87 @@
 {
  "gemini-3.8-flash": {
   "fails": 10,
-  "until": 1796486991,
+  "until": 1796518061,
   "ok": 0,
   "last_error": "HTTP 429 from generativelanguage.googleapis.com: You exceeded your current quota, please check your plan and billing det"
  },
  "gemini-3.7-flash": {
   "fails": 10,
-  "until": 1796486991,
+  "until": 1796518061,
   "ok": 0,
   "last_error": "HTTP 429 from generativelanguage.googleapis.com: You exceeded your current quota, please check your plan and billing det"
  },
  "gemini-3.6-flash": {
   "fails": 10,
-  "until": 1796486991,
+  "until": 1796518061,
   "ok": 0,
   "last_error": "HTTP 429 from generativelanguage.googleapis.com: You exceeded your current quota, please check your plan and billing det"
  },
  "gemini-3.5-flash-lite": {
   "fails": 10,
-  "until": 1796486991,
+  "until": 1796518061,
   "ok": 0,
   "last_error": "HTTP 429 from generativelanguage.googleapis.com: You exceeded your current quota, please check your plan and billing det"
  },
  "gemini-3.1-flash-lite": {
   "fails": 10,
-  "until": 1796486991,
+  "until": 1796518061,
   "ok": 0,
   "last_error": "HTTP 429 from generativelanguage.googleapis.com: You exceeded your current quota, please check your plan and billing det"
  },
  "gemini-3.5-flash": {
   "fails": 10,
-  "until": 1796486992,
+  "until": 1796518061,
   "ok": 0,
   "last_error": "HTTP 429 from generativelanguage.googleapis.com: You exceeded your current quota, please check your plan and billing det"
  },
  "gemini-2.5-flash": {
   "fails": 10,
-  "until": 1796656212,
+  "until": 1796687282,
   "ok": 0,
   "last_error": "HTTP 404 from generativelanguage.googleapis.com: This model models/gemini-2.5-flash is no longer available to new users."
  },
  "gemini-flash-latest": {
   "fails": 10,
-  "until": 1796486992,
+  "until": 1796518061,
   "ok": 0,
   "last_error": "HTTP 429 from generativelanguage.googleapis.com: You exceeded your current quota, please check your plan and billing det"
  },
  "gemini-flash-lite-latest": {
   "fails": 10,
-  "until": 1796486992,
+  "until": 1796518062,
   "ok": 0,
   "last_error": "HTTP 429 from generativelanguage.googleapis.com: You exceeded your current quota, please check your plan and billing det"
  },
  "gemini-2.5-pro": {
   "fails": 10,
-  "until": 1796656212,
+  "until": 1796687282,
   "ok": 0,
   "last_error": "HTTP 404 from generativelanguage.googleapis.com: This model models/gemini-2.5-pro is no longer available to new users. P"
  },
  "gemini-3.8-flash|feeds": {
-  "fails": 0,
-  "until": 0,
+  "fails": 1,
+  "until": 1796515511,
   "ok": 1796483450,
-  "last_error": ""
+  "last_error": "Cannot reach generativelanguage.googleapis.com"
  },
  "gemini-3.7-flash|feeds": {
   "fails": 10,
-  "until": 1796389597,
+  "until": 1796515636,
   "ok": 1795743017,
-  "last_error": "HTTP 503 from generativelanguage.googleapis.com: This model is currently experiencing high demand. Spikes in demand are "
+  "last_error": "Cannot reach generativelanguage.googleapis.com"
  },
  "gemini-3.6-flash|feeds": {
-  "fails": 0,
-  "until": 0,
+  "fails": 1,
+  "until": 1796521961,
   "ok": 1796388705,
-  "last_error": ""
+  "last_error": "output failed format check"
  },
  "gemini-3.5-flash-lite|feeds": {
-  "fails": 1,
-  "until": 1796332837,
-  "ok": 1796133986,
-  "last_error": "output failed format check"
+  "fails": 0,
+  "until": 0,
+  "ok": 1796514763,
+  "last_error": ""
  },
  "gemini-3.1-flash-lite|feeds": {
   "fails": 4,
