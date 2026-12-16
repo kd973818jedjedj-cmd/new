@@ -1,7 +1,4 @@
 [
- "Artex AI",
- "Optimizely Web Experimentation Platform / Major Websites",
- "Japanese Fugaku Supercomputer",
  "Equinor Energy Infrastructure",
  "NSA Classified Network",
  "Java4Shell Vulnerability",
@@ -58,5 +55,8 @@
  "Anthropic (Dario Amodei)",
  "AI-led cyberattacks breach US government websites",
  "Google deploys proactive Gemini Agent to take on rival AI assistants",
- "Apple halts rollout of Siri Recap and Live Rewind audio intelligence"
+ "Apple halts rollout of Siri Recap and Live Rewind audio intelligence",
+ "DEUTZ SerDia Supply-Chain Attack",
+ "'bex-co/bex' Repository Supply Chain Attack",
+ "Mailbird Installer Supply-Chain Attack"
 ]
