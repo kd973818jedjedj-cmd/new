@@ -1,5 +1,4 @@
 [
- "NSA Classified Network",
  "Java4Shell Vulnerability",
  "Perforce Puppet Enterprise Servers",
  "Microsoft Agent Framework PyPI Package",
@@ -58,5 +57,6 @@
  "DEUTZ SerDia Supply-Chain Attack",
  "'bex-co/bex' Repository Supply Chain Attack",
  "Mailbird Installer Supply-Chain Attack",
- "Meta"
+ "Meta",
+ "Google"
 ]
