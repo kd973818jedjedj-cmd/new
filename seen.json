@@ -1,7 +1,4 @@
 [
- "Java4Shell Vulnerability",
- "Perforce Puppet Enterprise Servers",
- "Microsoft Agent Framework PyPI Package",
  "Apache Roller",
  "NGINX HTTP/2",
  "F5 BIG-IP",
@@ -58,5 +55,8 @@
  "'bex-co/bex' Repository Supply Chain Attack",
  "Mailbird Installer Supply-Chain Attack",
  "Meta",
- "Google"
+ "Google",
+ "Cisco Secure Firewall ASA and FTD software",
+ "VMware vCenter Server",
+ "SAP NetWeaver"
 ]
