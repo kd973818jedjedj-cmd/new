@@ -1,6 +1,4 @@
 [
- "Apache Roller",
- "NGINX HTTP/2",
  "F5 BIG-IP",
  "International Ransomware Network",
  "NVIDIA",
@@ -58,5 +56,7 @@
  "Google",
  "Cisco Secure Firewall ASA and FTD software",
  "VMware vCenter Server",
- "SAP NetWeaver"
+ "SAP NetWeaver",
+ "Abbott",
+ "U.S. Department of Justice"
 ]
