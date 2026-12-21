@@ -1,6 +1,4 @@
 [
- "Medical imaging server (MONAI Label)",
- "Cisco Expressway",
  "Microsoft Entra Connect Health",
  "Riemann Hypothesis",
  "AI Supply Chain",
@@ -58,5 +56,7 @@
  "Mitel MiCollab and MiVoice",
  "Barracuda Email Security Gateway",
  "Acronis Backup plugin for cPanel & WHM",
- "OpenAI Millennium Prize Problem Breakthrough"
+ "OpenAI Millennium Prize Problem Breakthrough",
+ "Anthropic Safety and Research Restrictions",
+ "OpenAI Experimental AI Model Safety Incident"
 ]
